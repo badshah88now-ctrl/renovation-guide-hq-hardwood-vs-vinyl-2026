@@ -1,0 +1,1 @@
+# renovation-guide-hq-hardwood-vs-vinyl-2026
